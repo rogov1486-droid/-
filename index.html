@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApp — Погода</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>☀️ WeatherApp</h1>
+        <p>Узнай погоду в любом городе мира</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search">
+            <h2>Поиск погоды</h2>
+
+            <form id="searchForm">
+                <label for="cityInput">Название города</label>
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="cityInput"
+                        required
+                    >
+                    <button type="submit">Найти</button>
+                </div>
+            </form>
+
+            <p id="status" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="weather" id="weatherCard" hidden>
+            <h2 id="cityName"></h2>
+
+            <div class="weather-icon" id="weatherIcon"
+                 role="img" aria-label="Погода">☀️</div>
+
+            <p id="description"></p>
+
+            <div class="temperature" id="temperature"></div>
+
+            <div class="details">
+                <div class="detail">
+                    💧 Влажность
+                    <strong id="humidity"></strong>
+                </div>
+
+                <div class="detail">
+                    💨 Ветер
+                    <strong id="wind"></strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>Прогноз на 5 дней</h2>
+            <div id="forecast" class="forecast">
+                <p>Найди город, чтобы увидеть прогноз.</p>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <h2>Последние города</h2>
+
+            <div id="history"></div>
+
+            <button id="clearHistory" class="clear-button">
+                Очистить историю
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>WeatherApp © 2026 | Данные Open-Meteo</p>
+    </footer>
+
+</body>
+</html>
